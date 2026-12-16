@@ -41,11 +41,10 @@ main { max-width: 1100px; margin: 0 auto; padding: 24px; }
 @media (max-width: 760px) { .filters { grid-template-columns: 1fr 1fr; } .filters input { grid-column: 1 / -1; } }
 
 input, select, textarea, button { font: inherit; }
-input, select, textarea {
+input, select {
   width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--text);
 }
-textarea { min-height: 280px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9rem; }
-input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent-soft); border-color: var(--accent); }
+input:focus, select:focus { outline: 2px solid var(--accent-soft); border-color: var(--accent); }
 
 button, .btn {
   border: 0; border-radius: 8px; padding: 10px 16px; cursor: pointer;
@@ -74,22 +73,12 @@ button:disabled { opacity: .6; cursor: wait; }
 
 .note-view { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
 .note-view h1 { margin-top: 8px; }
-.prose table { border-collapse: collapse; margin: 12px 0; }
-.prose th, .prose td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; }
-.prose code { background: #f0f2f8; padding: 1px 5px; border-radius: 4px; }
-.prose pre { background: #f0f2f8; padding: 12px; border-radius: 8px; overflow-x: auto; }
-.prose pre code { background: none; padding: 0; }
-.prose blockquote { border-left: 4px solid var(--accent); margin: 12px 0; padding: 4px 14px; background: var(--accent-soft); border-radius: 0 8px 8px 0; }
-.prose img { max-width: 100%; }
 
 /* Admin */
 .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 18px; }
 .panel h2 { margin: 0 0 12px; font-size: 1.15rem; }
 .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 12px; }
 label { display: block; font-size: .85rem; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
-.split { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-@media (max-width: 860px) { .split { grid-template-columns: 1fr; } }
-.preview { border: 1px dashed var(--line); border-radius: 8px; padding: 12px 16px; min-height: 280px; overflow: auto; }
 .actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
 .status { font-size: .9rem; }
 .status.ok { color: var(--ok); }
@@ -102,3 +91,44 @@ table.list td.btns { white-space: nowrap; text-align: right; }
 table.list td.btns button { padding: 6px 10px; font-size: .82rem; margin-left: 4px; }
 
 details summary { cursor: pointer; font-weight: 600; }
+
+button.small, .btn.small { padding: 5px 10px; font-size: .82rem; }
+.btn.secondary { background: var(--accent-soft); color: var(--accent); }
+label.inline { display: flex; gap: 6px; align-items: center; margin: 0; font-weight: 400; }
+label.inline input { width: auto; }
+
+/* Cards */
+.card .thumb {
+  height: 150px; margin: -16px -16px 4px; border-radius: var(--radius) var(--radius) 0 0;
+  background: #eef1f8; overflow: hidden; display: flex; align-items: center; justify-content: center;
+}
+.card .thumb img { width: 100%; height: 100%; object-fit: cover; }
+.card .thumb.pdf span, .pdf-icon {
+  background: var(--danger); color: #fff; font-weight: 800; letter-spacing: .05em;
+  border-radius: 6px; padding: 8px 12px; font-size: .9rem;
+}
+
+/* Note page */
+.file { margin: 20px 0 0; }
+.file-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; font-weight: 600; }
+.file .photo { display: block; max-width: 100%; border: 1px solid var(--line); border-radius: 8px; }
+.pdf-frame { width: 100%; height: 80vh; border: 1px solid var(--line); border-radius: 8px; background: #eef1f8; }
+
+/* Upload */
+.dropzone {
+  display: block; border: 2px dashed var(--line); border-radius: var(--radius); padding: 26px; text-align: center;
+  cursor: pointer; color: var(--text); font-weight: 400; margin: 4px 0 12px; background: #fafbfe;
+}
+.dropzone:hover, .dropzone.over { border-color: var(--accent); background: var(--accent-soft); }
+.file-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; }
+.file-item { display: flex; align-items: center; gap: 12px; border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
+.file-item img { width: 56px; height: 56px; object-fit: cover; border-radius: 6px; }
+.file-item .pdf-icon { width: 56px; height: 56px; display: flex; align-items: center; justify-content: center; padding: 0; }
+.file-info { flex: 1; min-width: 0; }
+.file-name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.file-item .order { display: flex; gap: 4px; }
+.pdf-mobile { display: none; }
+@media (max-width: 760px) {
+  .pdf-frame { display: none; }
+  .pdf-mobile { display: block; text-align: center; padding: 18px; }
+}

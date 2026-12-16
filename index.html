@@ -6,8 +6,6 @@
   <title>IB Study Hub</title>
   <meta name="description" content="Free study notes, guides, practice questions and exam tips for IB students.">
   <link rel="stylesheet" href="assets/style.css">
-  <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
 </head>
 <body>
   <header class="top">
@@ -23,11 +21,11 @@
     <section id="listView">
       <div class="hero">
         <h1>Free IB study resources</h1>
-        <p>Notes, study guides, practice questions and exam tips, written by IB students for IB students.</p>
+        <p>Notes, study guides, practice questions and exam tips, shared by IB students for IB students.</p>
       </div>
 
       <div class="filters">
-        <input id="search" type="search" placeholder="Search notes, topics, keywords…">
+        <input id="search" type="search" placeholder="Search by title, topic, subject…">
         <select id="subjectFilter"></select>
         <select id="levelFilter"></select>
         <select id="typeFilter"></select>
@@ -45,7 +43,7 @@
         <div class="tags" id="noteTags"></div>
         <h1 id="noteTitle"></h1>
         <p class="hint" id="noteMeta"></p>
-        <div class="prose" id="noteBody"></div>
+        <div id="noteFiles"></div>
       </article>
     </section>
   </main>

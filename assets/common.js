@@ -9,12 +9,6 @@ const SUBJECTS = [
 const LEVELS = ["SL", "HL", "SL/HL"];
 const TYPES = ["Notes", "Study guide", "Practice questions", "Exam tips", "Other"];
 
-// Render markdown safely (marked + DOMPurify are loaded from a CDN in the HTML).
-function renderMarkdown(md) {
-  const html = window.marked ? marked.parse(md || "") : escapeHtml(md || "");
-  return window.DOMPurify ? DOMPurify.sanitize(html) : html;
-}
-
 function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
@@ -22,6 +16,24 @@ function escapeHtml(s) {
 function formatDate(iso) {
   if (!iso) return "";
   return new Date(iso).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
+}
+
+function formatSize(bytes) {
+  if (!bytes && bytes !== 0) return "";
+  if (bytes < 1024 * 1024) return `${Math.max(1, Math.round(bytes / 1024))} KB`;
+  return `${(bytes / 1024 / 1024).toFixed(1)} MB`;
+}
+
+// URL of an uploaded file, relative to the site root. Each path segment is encoded.
+function fileUrl(path) {
+  return path.split("/").map(encodeURIComponent).join("/");
+}
+
+function fileSummary(files) {
+  const imgs = files.filter(f => f.kind === "image").length;
+  const pdfs = files.filter(f => f.kind === "pdf").length;
+  return [imgs && `${imgs} photo${imgs > 1 ? "s" : ""}`, pdfs && `${pdfs} PDF${pdfs > 1 ? "s" : ""}`]
+    .filter(Boolean).join(" · ");
 }
 
 function fillSelect(select, values, placeholder) {

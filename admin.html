@@ -6,8 +6,6 @@
   <title>Admin – IB Study Hub</title>
   <meta name="robots" content="noindex">
   <link rel="stylesheet" href="assets/style.css">
-  <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
 </head>
 <body>
   <header class="top">
@@ -23,7 +21,7 @@
     <section class="panel" id="connectPanel">
       <h2>Admin sign-in</h2>
       <p class="hint">
-        Notes are saved straight into this site's GitHub repository. Sign in with a GitHub
+        Uploads are saved straight into this site's GitHub repository. Sign in with a GitHub
         <b>fine-grained personal access token</b> that has <b>Contents: Read and write</b> access to the repo.
         The token stays in this browser only. See the README for how to create one.
       </p>
@@ -37,8 +35,8 @@
       </div>
       <div class="actions">
         <button id="connectBtn">Sign in</button>
-        <label style="display:flex;gap:6px;align-items:center;margin:0;font-weight:400">
-          <input type="checkbox" id="remember" style="width:auto" checked> Remember on this device
+        <label class="inline">
+          <input type="checkbox" id="remember" checked> Remember on this device
         </label>
         <span class="status" id="connectStatus"></span>
       </div>
@@ -48,7 +46,7 @@
     <div id="adminArea" hidden>
       <section class="panel">
         <div class="actions" style="justify-content:space-between">
-          <h2 style="margin:0" id="formTitle">Add a new note</h2>
+          <h2 style="margin:0" id="formTitle">Upload a new note</h2>
           <div class="actions">
             <span class="hint" id="whoami"></span>
             <button class="secondary" id="signOutBtn">Sign out</button>
@@ -65,23 +63,21 @@
           <div><label for="fType">Type *</label><select id="fType"></select></div>
           <div><label for="fAuthor">Author / contributor</label><input id="fAuthor" placeholder="Your name"></div>
         </div>
-        <div class="split">
-          <div>
-            <label for="fContent">Content (Markdown supported: ## headings, **bold**, - lists, tables, &gt; quotes)</label>
-            <textarea id="fContent" placeholder="## Key ideas&#10;&#10;- Point one&#10;- Point two"></textarea>
-          </div>
-          <div>
-            <label>Live preview</label>
-            <div class="preview prose" id="preview"></div>
-          </div>
-        </div>
-        <br>
+
+        <label>Files * (photos or PDFs, up to 25 MB each)</label>
+        <label class="dropzone" id="dropzone" for="fileInput">
+          <input type="file" id="fileInput" accept="image/*,application/pdf,.pdf" multiple hidden>
+          <b>Click to choose files</b> or drag them here<br>
+          <span class="hint">You can add several photos, e.g. one per page. Large photos are shrunk automatically.</span>
+        </label>
+        <div class="file-list" id="fileList"></div>
+
         <div class="actions">
           <button id="saveBtn">Publish note</button>
           <button class="secondary" id="cancelBtn" hidden>Cancel editing</button>
           <span class="status" id="saveStatus"></span>
         </div>
-        <p class="hint">After publishing, GitHub Pages usually takes about a minute to update the live student site.</p>
+        <p class="hint">After publishing, GitHub Pages usually takes 1–2 minutes to update the live student site.</p>
       </section>
 
       <section class="panel">
@@ -91,7 +87,7 @@
         </div>
         <br>
         <table class="list">
-          <thead><tr><th>Title</th><th>Subject</th><th>Type</th><th>Updated</th><th></th></tr></thead>
+          <thead><tr><th>Title</th><th>Subject</th><th>Files</th><th>Updated</th><th></th></tr></thead>
           <tbody id="noteRows"></tbody>
         </table>
       </section>

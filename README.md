@@ -7,11 +7,12 @@ The app has two interfaces:
 
 | Page | Who | What it does |
 |---|---|---|
-| `index.html` | Students | Browse, search and read notes. Filter by subject, SL/HL and type (Notes, Study guide, Practice questions, Exam tips). |
-| `admin.html` | Team members | Sign in, then add, edit and delete notes, with a live Markdown preview. |
+| `index.html` | Students | Browse and search notes, filter by subject, SL/HL and type (Notes, Study guide, Practice questions, Exam tips), then view or download the photos and PDFs. |
+| `admin.html` | Team members | Sign in, then upload notes as photos and/or PDFs, and edit or delete them. |
 
-There is no server and no database. All notes live in [`data/notes.json`](data/notes.json).
-The admin page saves a note by committing that file to this repository through the GitHub API,
+There is no server and no database. Uploaded files are stored in the `uploads/` folder and the list of
+notes (title, subject, level, type, author, files) in [`data/notes.json`](data/notes.json).
+The admin page saves each upload as one commit to this repository through the GitHub API,
 and GitHub Pages hosts the site for free. Each change shows up in the repo's commit history,
 so you can see who added what and undo mistakes.
 
@@ -41,16 +42,22 @@ collaborator (Settings → Collaborators).
 
 1. Open `admin.html` on the live site. Owner and repository fill in automatically on GitHub Pages.
 2. Paste your token and click **Sign in**.
-3. Fill in the title, subject, type and content, then click **Publish note**.
-4. The student site updates within about a minute.
+3. Fill in the title, subject and type, then choose one or more photos or PDFs (or drag them in).
+   Use the arrows to put pages in order.
+4. Click **Publish note**. The student site updates within 1–2 minutes.
 
-Content uses Markdown: `## Heading`, `**bold**`, `- bullet`, `1. numbered`, `> tip box`, tables, and `` `code` ``.
+Upload rules:
+
+- Photos (JPG, PNG, WebP, GIF) and PDFs only, up to 25 MB per file.
+- Photos larger than 2400 px or 1.5 MB are shrunk and saved as JPEG in the browser before upload, so phone photos stay small.
+- iPhone HEIC photos are converted where the browser can read them (Safari). If you see an error, export the photo as JPG first.
+- GitHub Pages sites have a soft limit of about 1 GB. Prefer PDFs scanned at normal quality over huge scans.
 
 ## Security notes
 
 - The admin page is public, but it cannot change anything without a token that has write access to this repo.
 - The token is kept only in your browser (`localStorage` if you tick *Remember on this device*). Untick it on shared or school computers, and use **Sign out** when done.
-- Note content is sanitized before display, so pasted HTML cannot run scripts on the student site.
+- Only photos and PDFs can be uploaded; other file types are rejected.
 - If a token leaks, delete it on GitHub (Developer settings) and create a new one.
 
 ## Running locally
@@ -69,10 +76,11 @@ Then open http://localhost:8000. Signing in on the admin page still saves to the
 index.html          student interface
 admin.html          admin interface
 assets/style.css    shared styles
-assets/common.js    subjects, levels, types, Markdown rendering
+assets/common.js    subjects, levels, types, shared helpers
 assets/student.js   student page logic
-assets/admin.js     admin page logic (GitHub API)
-data/notes.json     all notes
+assets/admin.js     admin page logic (uploads via the GitHub API)
+data/notes.json     list of all notes
+uploads/<note-id>/  the photos and PDFs of each note
 ```
 
 To change the subject list or note types, edit the arrays at the top of `assets/common.js`.
