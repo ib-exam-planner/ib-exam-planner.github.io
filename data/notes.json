@@ -1,1 +1,240 @@
-[]
+[
+  {
+    "id": "math-aa-hl-exam-study-guide-lfxct",
+    "title": "Math AA HL Exam Study Guide",
+    "topic": "Probability distributions: discrete, binomial, continuous (HL), normal",
+    "subject": "Math AA",
+    "level": "HL",
+    "type": "Study guide",
+    "author": "Rinpei",
+    "files": [
+      {
+        "path": "uploads/math-aa-hl-exam-study-guide-lfxct/01-mxqimp-Math-AA-HL-Exam-Study-Guide.pdf",
+        "name": "Math AA HL Exam Study Guide.pdf",
+        "kind": "pdf",
+        "size": 108988
+      }
+    ],
+    "createdAt": "2026-11-14T12:00:00.000Z",
+    "updatedAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "distributions-unit-summary-pages-ncsbp",
+    "title": "Distributions Unit: Summary Pages",
+    "topic": "Random variables, binomial and normal distributions",
+    "subject": "Math AA",
+    "level": "HL",
+    "type": "Notes",
+    "author": "Rinpei",
+    "files": [
+      {
+        "path": "uploads/distributions-unit-summary-pages-ncsbp/01-mxqimp-Distributions-Unit-Summary-Pages.pdf",
+        "name": "Distributions Unit Summary Pages.pdf",
+        "kind": "pdf",
+        "size": 132229
+      }
+    ],
+    "createdAt": "2026-11-11T12:00:00.000Z",
+    "updatedAt": "2026-11-11T12:00:00.000Z"
+  },
+  {
+    "id": "probability-statistics-basics-cdp3e",
+    "title": "Probability & Statistics Basics",
+    "topic": "Probability, Venn diagrams, conditional probability, regression & correlation",
+    "subject": "Math AA",
+    "level": "HL",
+    "type": "Notes",
+    "author": "Rinpei",
+    "files": [
+      {
+        "path": "uploads/probability-statistics-basics-cdp3e/01-mxqimp-Probability-and-Statistics-Basics.pdf",
+        "name": "Probability and Statistics Basics.pdf",
+        "kind": "pdf",
+        "size": 689974
+      }
+    ],
+    "createdAt": "2026-10-12T12:00:00.000Z",
+    "updatedAt": "2026-10-12T12:00:00.000Z"
+  },
+  {
+    "id": "chemistry-hl-exam-study-guide-iw8uo",
+    "title": "Chemistry HL Exam Study Guide",
+    "topic": "Stoichiometry, energetics, equilibrium, acids and bases",
+    "subject": "Chemistry",
+    "level": "HL",
+    "type": "Study guide",
+    "author": "Rinpei",
+    "files": [
+      {
+        "path": "uploads/chemistry-hl-exam-study-guide-iw8uo/01-mxqimp-Chemistry-HL-Exam-Study-Guide.pdf",
+        "name": "Chemistry HL Exam Study Guide.pdf",
+        "kind": "pdf",
+        "size": 186730
+      }
+    ],
+    "createdAt": "2026-11-14T12:00:00.000Z",
+    "updatedAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "acids-bases-quiz-prep-r311r316-9b4kf",
+    "title": "Acids & Bases Quiz Prep (R3.1.1–R3.1.6)",
+    "topic": "R3.1 Proton transfer reactions",
+    "subject": "Chemistry",
+    "level": "HL",
+    "type": "Practice questions",
+    "author": "Rinpei",
+    "files": [
+      {
+        "path": "uploads/acids-bases-quiz-prep-r311r316-9b4kf/01-mxqimp-Acids-and-Bases-Notes.pdf",
+        "name": "Acids and Bases - Notes.pdf",
+        "kind": "pdf",
+        "size": 79883
+      },
+      {
+        "path": "uploads/acids-bases-quiz-prep-r311r316-9b4kf/02-mxqimp-Acids-and-Bases-Question-bank.pdf",
+        "name": "Acids and Bases - Question bank.pdf",
+        "kind": "pdf",
+        "size": 39748
+      },
+      {
+        "path": "uploads/acids-bases-quiz-prep-r311r316-9b4kf/03-mxqimp-Acids-and-Bases-Answer-key.pdf",
+        "name": "Acids and Bases - Answer key.pdf",
+        "kind": "pdf",
+        "size": 39929
+      }
+    ],
+    "createdAt": "2026-09-28T12:00:00.000Z",
+    "updatedAt": "2026-09-28T12:00:00.000Z"
+  },
+  {
+    "id": "acids-bases-notes-question-bank-el3gu",
+    "title": "Acids & Bases: Notes + Question Bank",
+    "topic": "R3.1 Proton transfer reactions",
+    "subject": "Chemistry",
+    "level": "HL",
+    "type": "Notes",
+    "author": "Rinpei",
+    "files": [
+      {
+        "path": "uploads/acids-bases-notes-question-bank-el3gu/01-mxqimp-Acids-and-Bases-Notes-and-Question-Bank.pdf",
+        "name": "Acids and Bases Notes and Question Bank.pdf",
+        "kind": "pdf",
+        "size": 149540
+      }
+    ],
+    "createdAt": "2026-09-28T12:00:00.000Z",
+    "updatedAt": "2026-09-28T12:00:00.000Z"
+  },
+  {
+    "id": "d1-gravitational-fields-xntcc",
+    "title": "D.1 Gravitational Fields",
+    "topic": "D.1 Gravitational fields",
+    "subject": "Physics",
+    "level": "HL",
+    "type": "Notes",
+    "author": "Rinpei",
+    "files": [
+      {
+        "path": "uploads/d1-gravitational-fields-xntcc/01-mxqimp-Physics-HL-D1-Gravitational-Fields.pdf",
+        "name": "Physics HL D1 Gravitational Fields.pdf",
+        "kind": "pdf",
+        "size": 91613
+      }
+    ],
+    "createdAt": "2026-10-13T12:00:00.000Z",
+    "updatedAt": "2026-10-13T12:00:00.000Z"
+  },
+  {
+    "id": "a5-relativity-b2-greenhouse-effect-hyplv",
+    "title": "A.5 Relativity & B.2 Greenhouse Effect",
+    "topic": "A.5 Galilean and special relativity · B.2 Greenhouse effect",
+    "subject": "Physics",
+    "level": "HL",
+    "type": "Study guide",
+    "author": "Rinpei",
+    "files": [
+      {
+        "path": "uploads/a5-relativity-b2-greenhouse-effect-hyplv/01-mxqimp-Overview.pdf",
+        "name": "Overview.pdf",
+        "kind": "pdf",
+        "size": 22967
+      },
+      {
+        "path": "uploads/a5-relativity-b2-greenhouse-effect-hyplv/02-mxqimp-A5-Special-relativity.pdf",
+        "name": "A5 Special relativity.pdf",
+        "kind": "pdf",
+        "size": 63957
+      },
+      {
+        "path": "uploads/a5-relativity-b2-greenhouse-effect-hyplv/03-mxqimp-A5-Question-bank.pdf",
+        "name": "A5 Question bank.pdf",
+        "kind": "pdf",
+        "size": 56512
+      },
+      {
+        "path": "uploads/a5-relativity-b2-greenhouse-effect-hyplv/04-mxqimp-B2-Greenhouse-effect.pdf",
+        "name": "B2 Greenhouse effect.pdf",
+        "kind": "pdf",
+        "size": 60210
+      },
+      {
+        "path": "uploads/a5-relativity-b2-greenhouse-effect-hyplv/05-mxqimp-B2-Question-bank.pdf",
+        "name": "B2 Question bank.pdf",
+        "kind": "pdf",
+        "size": 54982
+      },
+      {
+        "path": "uploads/a5-relativity-b2-greenhouse-effect-hyplv/06-mxqimp-Answers-and-mark-schemes.pdf",
+        "name": "Answers and mark schemes.pdf",
+        "kind": "pdf",
+        "size": 72468
+      },
+      {
+        "path": "uploads/a5-relativity-b2-greenhouse-effect-hyplv/07-mxqimp-Examiner-traps.pdf",
+        "name": "Examiner traps.pdf",
+        "kind": "pdf",
+        "size": 34563
+      }
+    ],
+    "createdAt": "2026-09-20T12:00:00.000Z",
+    "updatedAt": "2026-09-20T12:00:00.000Z"
+  },
+  {
+    "id": "d2-electric-fields-study-guide-qk2zi",
+    "title": "D.2 Electric Fields Study Guide",
+    "topic": "D.2 Electric and magnetic fields",
+    "subject": "Physics",
+    "level": "SL/HL",
+    "type": "Study guide",
+    "author": "Rinpei",
+    "files": [
+      {
+        "path": "uploads/d2-electric-fields-study-guide-qk2zi/01-mxqimp-Physics-D2-Electric-Fields-Study-Guide.pdf",
+        "name": "Physics D2 Electric Fields Study Guide.pdf",
+        "kind": "pdf",
+        "size": 50790
+      }
+    ],
+    "createdAt": "2026-11-10T12:00:00.000Z",
+    "updatedAt": "2026-11-10T12:00:00.000Z"
+  },
+  {
+    "id": "d2-electric-fields-question-bank-mcq-saq-us50k",
+    "title": "D.2 Electric Fields Question Bank (MCQ + SAQ)",
+    "topic": "D.2 Electric and magnetic fields",
+    "subject": "Physics",
+    "level": "SL/HL",
+    "type": "Practice questions",
+    "author": "Rinpei",
+    "files": [
+      {
+        "path": "uploads/d2-electric-fields-question-bank-mcq-saq-us50k/01-mxqimp-Physics-D2-Question-Bank.pdf",
+        "name": "Physics D2 Question Bank.pdf",
+        "kind": "pdf",
+        "size": 69257
+      }
+    ],
+    "createdAt": "2026-11-10T12:00:00.000Z",
+    "updatedAt": "2026-11-10T12:00:00.000Z"
+  }
+]
