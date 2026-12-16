@@ -1,4 +1,4 @@
-# IB Study Hub
+# IB Exam Planner
 
 A free study website for IB students, built as a CAS project (Group 3: Brendon Ahn, Thomas Cerqueira,
 Korin Chihara, Rinpei Okubo, Junwon Yang; supervisor Ms. Alena Kovarova).

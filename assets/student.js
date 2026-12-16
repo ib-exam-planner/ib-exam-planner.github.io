@@ -100,7 +100,7 @@ function showNote(id) {
   $("noteMeta").textContent = [n.topic, n.author && `by ${n.author}`, `updated ${formatDate(n.updatedAt)}`].filter(Boolean).join(" · ");
   $("noteFiles").innerHTML = n.files.map((f, i) => renderFile(f, i, n.files.length)).join("") ||
     '<p class="hint">This note has no files.</p>';
-  document.title = `${n.title} – IB Study Hub`;
+  document.title = `${n.title} – IB Exam Planner`;
   window.scrollTo(0, 0);
 }
 
@@ -109,7 +109,7 @@ function route() {
   if (id) return showNote(id);
   $("noteView").hidden = true;
   $("listView").hidden = false;
-  document.title = "IB Study Hub";
+  document.title = "IB Exam Planner";
   renderList();
 }
 
