@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IB Study Hub</title>
+  <meta name="description" content="Free study notes, guides, practice questions and exam tips for IB students.">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">IB <span>Study Hub</span></a>
+    <nav>
+      <a href="./" class="active">Notes</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- List view -->
+    <section id="listView">
+      <div class="hero">
+        <h1>Free IB study resources</h1>
+        <p>Notes, study guides, practice questions and exam tips, written by IB students for IB students.</p>
+      </div>
+
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search notes, topics, keywords…">
+        <select id="subjectFilter"></select>
+        <select id="levelFilter"></select>
+        <select id="typeFilter"></select>
+      </div>
+
+      <p class="hint" id="count"></p>
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="empty" hidden>No notes match your filters yet.</div>
+    </section>
+
+    <!-- Single-note view -->
+    <section id="noteView" hidden>
+      <p><a href="#" id="backLink">← Back to all notes</a></p>
+      <article class="note-view">
+        <div class="tags" id="noteTags"></div>
+        <h1 id="noteTitle"></h1>
+        <p class="hint" id="noteMeta"></p>
+        <div class="prose" id="noteBody"></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="assets/common.js"></script>
+  <script src="assets/student.js"></script>
+</body>
+</html>

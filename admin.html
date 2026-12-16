@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin – IB Study Hub</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">IB <span>Study Hub</span></a>
+    <nav>
+      <a href="./">Notes</a>
+      <a href="admin.html" class="active">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Step 1: connect to GitHub -->
+    <section class="panel" id="connectPanel">
+      <h2>Admin sign-in</h2>
+      <p class="hint">
+        Notes are saved straight into this site's GitHub repository. Sign in with a GitHub
+        <b>fine-grained personal access token</b> that has <b>Contents: Read and write</b> access to the repo.
+        The token stays in this browser only. See the README for how to create one.
+      </p>
+      <div class="row">
+        <div><label for="owner">GitHub owner</label><input id="owner" placeholder="e.g. your-username"></div>
+        <div><label for="repo">Repository</label><input id="repo" placeholder="e.g. ib-study-hub"></div>
+        <div><label for="branch">Branch</label><input id="branch" value="main"></div>
+      </div>
+      <div class="row">
+        <div><label for="token">Access token</label><input id="token" type="password" placeholder="github_pat_…" autocomplete="off"></div>
+      </div>
+      <div class="actions">
+        <button id="connectBtn">Sign in</button>
+        <label style="display:flex;gap:6px;align-items:center;margin:0;font-weight:400">
+          <input type="checkbox" id="remember" style="width:auto" checked> Remember on this device
+        </label>
+        <span class="status" id="connectStatus"></span>
+      </div>
+    </section>
+
+    <!-- Step 2: manage notes -->
+    <div id="adminArea" hidden>
+      <section class="panel">
+        <div class="actions" style="justify-content:space-between">
+          <h2 style="margin:0" id="formTitle">Add a new note</h2>
+          <div class="actions">
+            <span class="hint" id="whoami"></span>
+            <button class="secondary" id="signOutBtn">Sign out</button>
+          </div>
+        </div>
+        <br>
+        <div class="row">
+          <div style="grid-column: span 2"><label for="fTitle">Title *</label><input id="fTitle" placeholder="e.g. Photosynthesis summary"></div>
+          <div><label for="fTopic">Topic / unit</label><input id="fTopic" placeholder="e.g. C1.3 Photosynthesis"></div>
+        </div>
+        <div class="row">
+          <div><label for="fSubject">Subject *</label><select id="fSubject"></select></div>
+          <div><label for="fLevel">Level</label><select id="fLevel"></select></div>
+          <div><label for="fType">Type *</label><select id="fType"></select></div>
+          <div><label for="fAuthor">Author / contributor</label><input id="fAuthor" placeholder="Your name"></div>
+        </div>
+        <div class="split">
+          <div>
+            <label for="fContent">Content (Markdown supported: ## headings, **bold**, - lists, tables, &gt; quotes)</label>
+            <textarea id="fContent" placeholder="## Key ideas&#10;&#10;- Point one&#10;- Point two"></textarea>
+          </div>
+          <div>
+            <label>Live preview</label>
+            <div class="preview prose" id="preview"></div>
+          </div>
+        </div>
+        <br>
+        <div class="actions">
+          <button id="saveBtn">Publish note</button>
+          <button class="secondary" id="cancelBtn" hidden>Cancel editing</button>
+          <span class="status" id="saveStatus"></span>
+        </div>
+        <p class="hint">After publishing, GitHub Pages usually takes about a minute to update the live student site.</p>
+      </section>
+
+      <section class="panel">
+        <div class="actions" style="justify-content:space-between">
+          <h2 style="margin:0">All notes (<span id="noteCount">0</span>)</h2>
+          <input id="adminSearch" type="search" placeholder="Filter…" style="max-width:240px">
+        </div>
+        <br>
+        <table class="list">
+          <thead><tr><th>Title</th><th>Subject</th><th>Type</th><th>Updated</th><th></th></tr></thead>
+          <tbody id="noteRows"></tbody>
+        </table>
+      </section>
+    </div>
+  </main>
+
+  <script src="assets/common.js"></script>
+  <script src="assets/admin.js"></script>
+</body>
+</html>

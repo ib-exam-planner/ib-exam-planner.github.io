@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bio-cell-theory",
+    "title": "Cell Theory & Cell Structure",
+    "subject": "Biology",
+    "level": "SL/HL",
+    "type": "Notes",
+    "topic": "A2.2 Cell structure",
+    "author": "IB Study Hub team",
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z",
+    "content": "## Cell theory\n\n1. All living organisms are composed of one or more cells.\n2. The cell is the smallest unit of life.\n3. Cells only arise from pre-existing cells.\n\n## Prokaryotes vs eukaryotes\n\n| Feature | Prokaryote | Eukaryote |\n|---|---|---|\n| Nucleus | No (nucleoid) | Yes |\n| Ribosomes | 70S | 80S |\n| Organelles | None membrane-bound | Many |\n\n> **Exam tip:** When asked to *compare*, always give similarities **and** differences."
+  },
+  {
+    "id": "math-aa-derivatives-tips",
+    "title": "Differentiation: Common Mistakes",
+    "subject": "Math AA",
+    "level": "HL",
+    "type": "Exam tips",
+    "topic": "Calculus",
+    "author": "IB Study Hub team",
+    "createdAt": "2026-12-02T09:00:00.000Z",
+    "updatedAt": "2026-12-02T09:00:00.000Z",
+    "content": "## Watch out for\n\n- Forgetting the **chain rule** on composite functions, e.g. `d/dx sin(3x) = 3cos(3x)`.\n- Mixing up the quotient rule order: `(v·u' − u·v') / v²`.\n- Not stating `dy/dx = 0` before solving for stationary points.\n\n## Paper 1 strategy\n\nShow every step: method marks are awarded even when the final answer is wrong."
+  }
+]
